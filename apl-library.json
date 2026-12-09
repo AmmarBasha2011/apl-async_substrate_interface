@@ -1,20 +1,20 @@
 {
-  "name": "async_substrate_interface",
-  "package": "async-substrate-interface",
-  "version": "1.0.0",
-  "title": "مكتبة async_substrate_interface — مكتبة async_substrate_interface للغة APL للغة APL",
-  "description": "مكتبة async_substrate_interface للغة APL. كلمات عربية للغة APL تلف حزمة async_substrate_interface.",
-  "entry": "async_substrate_interface_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "async-substrate-interface"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "async_substrate_interface"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-async_substrate_interface"
+ "name": "async_substrate_interface",
+ "package": "async-substrate-interface",
+ "version": "1.0.0",
+ "title": "مكتبة async_substrate_interface للغة APL",
+ "description": "مكتبة async_substrate_interface للغة APL. كلمات عربية للغة APL تلف حزمة async_substrate_interface.",
+ "entry": "async_substrate_interface_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "async-substrate-interface"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "async_substrate_interface"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-async_substrate_interface"
 }
