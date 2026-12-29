@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة async_substrate_interface للغة APL
 
 مكتبة async_substrate_interface للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `async_substrate_interface`.
